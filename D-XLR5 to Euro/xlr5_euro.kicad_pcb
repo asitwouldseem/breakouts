@@ -1109,7 +1109,7 @@
 			(uuid "60ee3d35-a054-40f0-8e36-0b871dcbacce")
 		)
 		(embedded_fonts no)
-		(model "/Users/cameron/Documents/Projects/xlr-phoenix/libraries/NC5FDM3-H-1/nc5fdm3-h-1.stp"
+		(model "/Users/cameron/Documents/Projects/breakouts/libraries/NC5FDM3-H-1/nc5fdm3-h-1.stp"
 			(offset
 				(xyz 10 23.5 14.5)
 			)
