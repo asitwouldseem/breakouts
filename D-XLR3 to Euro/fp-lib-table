@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "NC3FD-H") (type "KiCad") (uri "${KIPRJMOD}/../libraries/NC3FD-H") (options "") (descr ""))
+)
