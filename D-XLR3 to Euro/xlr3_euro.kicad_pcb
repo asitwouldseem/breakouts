@@ -500,7 +500,7 @@
 			(at 4 -10.75 90)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "c4726ad1-903c-4409-8868-40e53066e6e3")
+			(uuid "0fd6a129-9b20-4d50-94f9-3465f2ae1c5b")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -511,7 +511,7 @@
 		(property "Value" "XLR3"
 			(at 4 -14.78 90)
 			(layer "F.SilkS")
-			(uuid "56a0e7fb-ee34-4b29-b316-b78e37409d36")
+			(uuid "384f14a8-9c86-41da-a938-680e71f15046")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -523,7 +523,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "8577548c-981a-4061-be91-76dea0509242")
+			(uuid "a5ce2416-b84d-4a40-baac-639f53a2a863")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -534,7 +534,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "301defe0-82b8-448f-83dc-d46c9fb2990c")
+			(uuid "b32c1593-e5f4-423e-b1c6-27e2857c8403")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1129,6 +1129,17 @@
 		)
 	)
 	(gr_rect
+		(start 142.85 103.85)
+		(end 153.35 117.65)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "B.SilkS")
+		(uuid "60fe7b00-95ef-4175-aa55-ded7f24210b2")
+	)
+	(gr_rect
 		(start 113.85 96.675)
 		(end 153.85 126.8)
 		(stroke
@@ -1139,37 +1150,53 @@
 		(layer "Edge.Cuts")
 		(uuid "e00582c1-06c5-422d-9e31-70b59b7523d2")
 	)
-	(gr_text "+"
-		(at 115.302381 111.4 0)
-		(layer "F.SilkS")
-		(uuid "683461f1-d544-4a7d-a29d-c105ff77e55b")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
-	(gr_text "-"
-		(at 115.302381 116.55 0)
-		(layer "F.SilkS")
-		(uuid "9d484822-17d0-4845-b54c-05ef7544140e")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
-	(gr_text "⏚"
-		(at 115.302381 106.1 270)
-		(layer "F.SilkS")
+	(gr_text "(F) ⏚ (M) +"
+		(at 152.85 107.59825 0)
+		(layer "B.SilkS")
 		(uuid "2c10a1b6-b885-41a3-850c-f1e72b39c61f")
 		(effects
 			(font
 				(size 1 1)
 				(thickness 0.15)
 			)
+			(justify left mirror)
+		)
+	)
+	(gr_text "(F) - (M) -"
+		(at 152.85 111.75 0)
+		(layer "B.SilkS")
+		(uuid "008ce07d-682f-4444-bcdc-30c53505af1e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left mirror)
+		)
+	)
+	(gr_text "(F) + (M) ⏚"
+		(at 152.85 115.75 0)
+		(layer "B.SilkS")
+		(uuid "3b753d32-ded9-4908-a4db-25ce0bc90264")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left mirror)
+		)
+	)
+	(gr_text "XLR PINOUT"
+		(at 148.1 104.85 0)
+		(layer "B.SilkS")
+		(uuid "8f0911fd-65e1-410a-83c7-a258398b5a0d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.2)
+				(bold yes)
+			)
+			(justify mirror)
 		)
 	)
 	(segment
@@ -1227,14 +1254,6 @@
 		(layer "F.Cu")
 		(net "Net-(J1-Pin_2)")
 		(uuid "ec7b5564-616b-4a8e-927e-f3d8a622dcf5")
-	)
-	(segment
-		(start 121.33375 116.55)
-		(end 121.28375 116.5)
-		(width 2)
-		(layer "B.Cu")
-		(net "Net-(J1-Pin_3)")
-		(uuid "7cf03bc4-ec9b-4359-a00e-3e8faabcc31b")
 	)
 	(segment
 		(start 128 115.2)
