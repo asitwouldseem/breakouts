@@ -1117,14 +1117,26 @@
 		)
 		(embedded_fonts no)
 		(model "NC3FD-H.stp"
+			(hide yes)
 			(offset
-				(xyz 3.99999994 10.89999945 -2.35999986)
+				(xyz 4 22.5 15.5)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz 90 180 -0)
+			)
+		)
+		(model "/Users/cameron/Documents/Projects/breakouts/libraries/NC3MD-H/NC3MD-H.stp"
+			(offset
+				(xyz 4 22.5 15)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 -0 -180)
 			)
 		)
 	)

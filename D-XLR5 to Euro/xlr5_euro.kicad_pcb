@@ -1110,8 +1110,20 @@
 		)
 		(embedded_fonts no)
 		(model "/Users/cameron/Documents/Projects/breakouts/libraries/NC5FDM3-H-1/nc5fdm3-h-1.stp"
+			(hide yes)
 			(offset
 				(xyz 10 23.5 14.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 -0 -180)
+			)
+		)
+		(model "/Users/cameron/Documents/Projects/breakouts/libraries/NC5MDM3-H/nc5mdm3-h-1.stp"
+			(offset
+				(xyz 10.5 23.5 15.5)
 			)
 			(scale
 				(xyz 1 1 1)
