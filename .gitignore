@@ -43,3 +43,5 @@ fp-info-cache
 *.kicad_prl
 /libraries
 .DS_Store
+/D-XLR3 to Euro/production
+/D-XLR5 to Euro/production
