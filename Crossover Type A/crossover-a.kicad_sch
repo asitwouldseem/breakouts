@@ -1244,7 +1244,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_THT:L_Toroid_Horizontal_D40.0mm_P48.26mm"
+		(property "Footprint" "Inductor_THT:L_Toroid_Horizontal_D49.3mm_P44.60mm_Vishay_TJ8"
 			(at 111.76 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -1977,7 +1977,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Inductor_THT:L_Toroid_Vertical_L21.6mm_W11.4mm_P7.62mm_Pulse_KM-3"
+		(property "Footprint" "Inductor_THT:L_Toroid_Vertical_L41.9mm_W19.1mm_P15.80mm_Vishay_TJ7"
 			(at 128.27 110.49 0)
 			(hide yes)
 			(show_name no)
